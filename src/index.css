@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom styles for professional scrollbars and subtle layout details */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff8ec;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e2d2bc;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cbb497;
+}
+
+/* Custom layout animations or resets */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #faf6f0;
+  color: #1f1f1f;
+  overflow-x: hidden;
+}
+
+.customizer-input {
+  @apply w-full px-3 py-2 bg-white border border-stone-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all;
+}
+
+.customizer-label {
+  @apply block text-xs font-medium text-stone-600 mb-1;
+}
+
+.customizer-section-title {
+  @apply text-xs font-semibold uppercase tracking-wider text-stone-400 mb-3 flex items-center gap-2;
+}
+
+/* Aspect ratio helpers */
+.aspect-square {
+  aspect-ratio: 1 / 1;
+}

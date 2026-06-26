@@ -1,0 +1,8 @@
+{
+  "name": "Shopify Landing Page Architect",
+  "description": "A high-fidelity conversion-focused Shopify Online Store 2.0 landing page builder and customizer simulator for the Adjustable Long Handle Scrub Brush.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
